@@ -75,11 +75,7 @@ export const news: NewsItem[] = [
   },
   {
     date: 'Nov 2025',
-    html: 'First preprint on arXiv: <a href="https://arxiv.org/abs/2512.00482">probing layer-wise robustness and sensitivity of speech enhancement models</a>.',
-  },
-  {
-    date: '2024',
-    html: 'Started my MSc in Electrical Engineering at the Technion with Dr. Amir Ivry and Prof. Israel Cohen.',
+    html: 'Preprint on arXiv: <a href="https://arxiv.org/abs/2512.00482">probing layer-wise robustness and sensitivity of speech enhancement models</a>.',
   },
 ];
 
