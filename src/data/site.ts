@@ -50,8 +50,12 @@ export type NewsItem = { date: string; html: string };
 
 export const news: NewsItem[] = [
   {
+    date: 'Dec 2026',
+    html: 'Presented <a href="https://openreview.net/forum?id=RtcBL6Aupd"><em>The Hardening Tax</em></a> as a poster at the <a href="https://agentwild-workshop.github.io/neurips2026/">NeurIPS 2026 Workshop on Agents in the Wild (AIWILD)</a> in Sydney.',
+  },
+  {
     date: 'Sep 2026',
-    html: '<em>The Hardening Tax</em> was accepted to the NeurIPS 2026 Workshop on Agents in the Wild. See you in Sydney in December.',
+    html: '<a href="https://openreview.net/forum?id=RtcBL6Aupd"><em>The Hardening Tax</em></a> was accepted to the NeurIPS 2026 Workshop on Agents in the Wild.',
   },
   {
     date: 'Sep 2026',
@@ -59,7 +63,7 @@ export const news: NewsItem[] = [
   },
   {
     date: 'Aug 2026',
-    html: '<a href="https://arxiv.org/abs/2608.02670"><em>Permission Denied</em></a> is on arXiv, and we open-sourced <a href="https://github.com/boundary-bench/boundary-bench">Boundary-Bench</a> for evaluating coding agents under security policy.',
+    html: '<a href="https://arxiv.org/abs/2608.02670"><em>The Hardening Tax</em></a> is on arXiv, and we open-sourced <a href="https://github.com/boundary-bench/boundary-bench">Boundary-Bench</a> for evaluating coding agents under security policy.',
   },
   {
     date: 'May 2026',
@@ -97,15 +101,16 @@ export const me = 'Yair Amar';
 export const publications: Publication[] = [
   {
     id: 'hardening-tax',
-    summary: 'Enterprise security policy costs coding agents up to 18.3 points of success and 167.3% more cost on Terminal-Bench 2.1, and the best model depends on the policy.',
-    abstract: 'Coding agents increasingly run inside organizations whose security controls (scoped credentials, restricted egress, read-only filesystems, non-root execution) constrain them like any other software. Existing benchmarks, however, evaluate agents almost exclusively in permissive sandboxes, so it is unknown how performance changes when policy is enforced. In this work, we evaluate 12 coding agents on Terminal-Bench 2.1 across nested security policy levels derived from common real-world enterprise restrictions. Hardening is never free but far from uniform: under the strictest policy, success losses reach 18.3 points and cost inflation 167.3%, and the two axes disagree; the model that best preserves success is also the one that loses the most efficiency, so model choice is policy-dependent. Beyond aggregate scores, we characterize how agents behave when policy blocks their actions and decompose the failures hardening induces: runs grind into timeouts or wrong solutions rather than stopping early, in a mix that differs by model. To ground comparisons, we verify task solvability under the strictest policy, separating model failures from tasks the policy forecloses. We release Boundary-Bench, an open-source hardening plugin enabling policy-constrained evaluation of coding agents on Terminal-Bench and compatible benchmarks.',
+    summary: 'Enterprise security policy costs coding agents up to 18.4 points of success and 167.3% more cost on Terminal-Bench 2.1, and the best model depends on the policy.',
+    abstract: 'Security policies govern what each user in an organization can access and which actions they can take. These policies also govern coding agents through controls such as scoped credentials, restricted egress, read-only filesystems, and non-root execution. Existing benchmarks, however, evaluate agents almost exclusively in permissive sandboxes, so it is unknown how performance changes when policy is enforced. We evaluate twelve coding agents on Terminal-Bench 2.1 across nested security policy levels derived from common enterprise restrictions. Hardening is never free but far from uniform: under the strictest policy, success losses reach 18.4 points and cost inflation reaches 167.3%, and the two axes disagree; the model with the smallest observed drop in success also has the largest percentage increase in cost, so model choice is policy-dependent. Beyond aggregate scores, we characterize how agents behave when policy blocks their actions and decompose the failures hardening induces: trials grind into timeouts or wrong solutions rather than stopping early, in a mix that differs by model. To ground comparisons, we verify task solvability under the strictest policy, separating model failures from tasks the policy forecloses. We release an open-source policy enforcement plugin enabling policy-constrained evaluation of coding agents on Terminal-Bench and compatible benchmarks.',
     title: 'The Hardening Tax: Policy-Graded Evaluation of Coding Agents under Enterprise Security Constraints',
     authors: ['Yair Amar*', 'Dotan Davidovich*', 'Hai Rozencwajg*', 'Or Hiltch', 'Ravid Shwartz-Ziv'],
     venue: 'NeurIPS 2026 Workshop on Agents in the Wild',
     year: 2026,
-    note: '* Equal contribution. Extended version on arXiv as "Permission Denied: Policy-Graded Evaluation of Coding Agents in Hardened Environments".',
+    note: '* Equal contribution.',
     links: [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2608.02670' },
+      { label: 'OpenReview', href: 'https://openreview.net/forum?id=RtcBL6Aupd' },
       { label: 'Code', href: 'https://github.com/boundary-bench/boundary-bench' },
       { label: 'Website', href: 'https://boundarybench.com/', icon: '/logos/boundary-bench.svg' },
     ],
