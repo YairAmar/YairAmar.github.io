@@ -160,7 +160,7 @@ export const experience: Entry[] = [
   },
   {
     title: 'Data Scientist',
-    org: 'Defence industry',
+    org: 'Defence',
     icon: '/logos/stealth.svg',
     when: '2020 to 2026',
   },
