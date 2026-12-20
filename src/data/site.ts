@@ -149,7 +149,7 @@ export const experience: Entry[] = [
     org: 'Accomplish',
     icon: '/logos/accomplish.png',
     when: 'Mar 2026 to present',
-    detail: 'Evaluation of coding agents under enterprise security policy.',
+    detail: 'Coding Agents, Evals',
   },
   {
     title: 'Senior Research Scientist',
