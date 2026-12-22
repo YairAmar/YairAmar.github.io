@@ -58,10 +58,6 @@ export const news: NewsItem[] = [
     html: '<a href="https://openreview.net/forum?id=RtcBL6Aupd"><em>The Hardening Tax</em></a> was accepted to the NeurIPS 2026 Workshop on Agents in the Wild.',
   },
   {
-    date: 'Sep 2026',
-    html: 'Our speech enhancement probing paper is under review at IEEE TASLP. The updated preprint is on <a href="https://arxiv.org/abs/2512.00482">arXiv</a>.',
-  },
-  {
     date: 'Aug 2026',
     html: '<a href="https://arxiv.org/abs/2608.02670"><em>The Hardening Tax</em></a> is on arXiv, and we open-sourced <a href="https://github.com/boundary-bench/boundary-bench">Boundary-Bench</a> for evaluating coding agents under security policy.',
   },
